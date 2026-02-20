@@ -1,0 +1,195 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Swaad Mahal</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Manrope:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <nav class="navbar">
+    <div class="brand">
+      <div class="logo-mark" aria-hidden="true">SM</div>
+      <div class="brand-text">
+        <span class="brand-name">Swaad Mahal</span>
+        <span class="brand-tagline">Fine Dining</span>
+      </div>
+    </div>
+
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="products.html">Menu</a></li>
+      <li><a href="#">Reservations</a></li>
+    </ul>
+
+    <div class="nav-actions">
+      <a class="nav-cta" href="#">Book Table</a>
+      <a class="nav-cta" href="#" data-admin-gate="true" aria-label="Admin panel">Admin</a>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <img id="hero-image" class="hero-image" src="img/hero_img.webp" alt="Luxury restaurant dining space" />
+
+    <div class="hero-overlay"></div>
+
+    <div class="hero-content">
+      <p class="hero-kicker">Michelin-Inspired Experience</p>
+      <h1>Elevated Tastes, Timeless Ambience</h1>
+      <p class="hero-copy">Discover curated tasting menus, candlelit interiors, and unforgettable evenings at Swaad Mahal.</p>
+      <a href="#" class="hero-btn">Explore Menu</a>
+    </div>
+  </header>
+
+  <section class="todays-offer" aria-label="Today's Offer">
+    <div class="offer-content">
+      <p class="offer-kicker">Today's Offer</p>
+      <h2>Chef's Signature Tasting Menu</h2>
+      <p class="offer-copy">7-course gourmet experience with complimentary sparkling welcome drink.</p>
+    </div>
+    <div class="offer-price-box">
+      <p class="offer-price-label">Special Price</p>
+      <p class="offer-price">INR 89</p>
+      <p class="offer-note">Per guest • Limited seats tonight</p>
+    </div>
+  </section>
+
+  <section class="category-products" aria-label="Category Wise Restaurant Products">
+    <div class="category-header">
+      <p class="category-kicker">Category Wise Products</p>
+      <h2>Our Signature Selections</h2>
+    </div>
+
+    <div class="category-filters" aria-label="Product Categories">
+      <a class="category-btn active" href="products.html?category=all">All</a>
+      <a class="category-btn" href="products.html?category=starters">Starters</a>
+      <a class="category-btn" href="products.html?category=main">Main Course</a>
+      <a class="category-btn" href="products.html?category=desserts">Desserts</a>
+      <a class="category-btn" href="products.html?category=drinks">Drinks</a>
+    </div>
+
+    <div class="product-grid">
+      <article class="product-card" data-category="starters">
+        <a class="product-link" href="products.html?category=starters">
+          <img src="img/berger.jpg" alt="Crispy Veg Burger" />
+          <div class="product-info">
+            <p class="product-type">Starter</p>
+            <h3>Crispy Veg Burger</h3>
+            <p class="product-price">INR 420</p>
+          </div>
+        </a>
+      </article>
+
+      <article class="product-card" data-category="main">
+        <a class="product-link" href="products.html?category=main">
+          <img src="img/noodles.jpg" alt="Hakka Noodles Platter" />
+          <div class="product-info">
+            <p class="product-type">Main Course</p>
+            <h3>Hakka Noodles Platter</h3>
+            <p class="product-price">INR 760</p>
+          </div>
+        </a>
+      </article>
+
+      <article class="product-card" data-category="desserts">
+        <a class="product-link" href="products.html?category=desserts">
+          <img src="img/icreame.jpg" alt="Vanilla Ice Cream" />
+          <div class="product-info">
+            <p class="product-type">Dessert</p>
+            <h3>Vanilla Ice Cream</h3>
+            <p class="product-price">INR 340</p>
+          </div>
+        </a>
+      </article>
+
+      <article class="product-card" data-category="drinks">
+        <a class="product-link" href="products.html?category=drinks">
+          <img src="img/Cold_Drink.jpg" alt="Cold Drink Combo" />
+          <div class="product-info">
+            <p class="product-type">Drink</p>
+            <h3>Cold Drink Combo</h3>
+            <p class="product-price">INR 280</p>
+          </div>
+        </a>
+      </article>
+
+      <article class="product-card" data-category="main">
+        <a class="product-link" href="products.html?category=main">
+          <img src="img/pizza.jpg" alt="Cheese Burst Pizza" />
+          <div class="product-info">
+            <p class="product-type">Main Course</p>
+            <h3>Cheese Burst Pizza</h3>
+            <p class="product-price">INR 890</p>
+          </div>
+        </a>
+      </article>
+
+      <article class="product-card" data-category="starters">
+        <a class="product-link" href="products.html?category=starters">
+          <img src="img/berger1.jpg" alt="Classic Burger Bites" />
+          <div class="product-info">
+            <p class="product-type">Starter</p>
+            <h3>Classic Burger Bites</h3>
+            <p class="product-price">INR 390</p>
+          </div>
+        </a>
+      </article>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <h3>Swaad Mahal</h3>
+        <p>Luxury dining experience with curated flavors, elegant ambience, and unforgettable evenings.</p>
+      </div>
+
+      <div class="footer-links">
+        <h4>Quick Links</h4>
+        <a href="index.html">Home</a>
+        <a href="products.html">Menu</a>
+        <a href="admin.html">Admin</a>
+        <a href="#">Reservations</a>
+        <a href="#">Contact</a>
+      </div>
+
+      <div class="footer-contact">
+        <h4>Contact</h4>
+        <p>+91 98765 43210</p>
+        <p>hello@swaadmahal.com</p>
+        <p>Mumbai, India</p>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2026 Swaad Mahal. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <div id="admin-login-modal" class="modal-backdrop hidden" aria-hidden="true">
+    <div class="modal-card admin-login-card" role="dialog" aria-modal="true" aria-labelledby="admin-login-title">
+      <h3 id="admin-login-title">Admin Login</h3>
+      <form id="admin-login-form" class="order-form">
+        <label for="admin-username">Username</label>
+        <input id="admin-username" type="text" placeholder="Enter admin username" required />
+
+        <label for="admin-password">Password</label>
+        <input id="admin-password" type="password" placeholder="Enter admin password" required />
+
+        <p id="admin-login-error" class="form-error"></p>
+
+        <div class="modal-actions">
+          <button id="admin-login-cancel" class="modal-btn-secondary" type="button">Cancel</button>
+          <button class="modal-btn-primary" type="submit">Login</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+
+  <script src="script.js"></script>
+</body>
+</html>

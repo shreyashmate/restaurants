@@ -1,0 +1,119 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Swaad Mahal | Products</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Manrope:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <nav class="navbar">
+    <div class="brand">
+      <div class="logo-mark" aria-hidden="true">SM</div>
+      <div class="brand-text">
+        <span class="brand-name">Swaad Mahal</span>
+        <span class="brand-tagline">Fine Dining</span>
+      </div>
+    </div>
+
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="products.html">Menu</a></li>
+      <li><a href="#">Reservations</a></li>
+    </ul>
+    
+    <div class="nav-actions">
+    <a class="nav-cta" href="#">Book Table</a>
+    <a class="nav-cta" href="#" data-admin-gate="true" aria-label="Admin panel">Admin</a>
+    </div>
+  </nav>
+
+  <main class="product-page">
+    <section class="product-page-head">
+      <p class="category-kicker">All Products</p>
+      <h1>Order From Our Image Menu</h1>
+    </section>
+
+    <section class="product-layout">
+      <div id="all-products-grid" class="all-products-grid"></div>
+
+      <aside class="order-panel">
+        <h2>Your Order</h2>
+        <div id="order-list" class="order-list">
+          <p class="order-empty">No products added yet.</p>
+        </div>
+        <div class="order-total-row">
+          <span>Total</span>
+          <strong id="order-total">INR 0</strong>
+        </div>
+        <button id="place-order-btn" class="place-order-btn" type="button">Place Order</button>
+      </aside>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <h3>Swaad Mahal</h3>
+        <p>Luxury dining experience with curated flavors, elegant ambience, and unforgettable evenings.</p>
+      </div>
+
+      <div class="footer-links">
+        <h4>Quick Links</h4>
+        <a href="index.html">Home</a>
+        <a href="products.html">Menu</a>
+        <a href="#">Reservations</a>
+        <a href="#">Contact</a>
+      </div>
+
+      <div class="footer-contact">
+        <h4>Contact</h4>
+        <p>+91 98765 43210</p>
+        <p>hello@swaadmahal.com</p>
+        <p>Mumbai, India</p>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>(c) 2026 Swaad Mahal. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <div id="order-modal" class="modal-backdrop hidden" aria-hidden="true">
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="order-modal-title">
+      <h3 id="order-modal-title">Place Your Order</h3>
+      <form id="order-form" class="order-form">
+        <label for="customer-name">Name</label>
+        <input id="customer-name" name="customerName" type="text" placeholder="Enter your name" required />
+
+        <label for="customer-phone">Phone Number</label>
+        <input id="customer-phone" name="customerPhone" type="tel" placeholder="10-digit Indian mobile number" pattern="[6-9][0-9]{9}" maxlength="10" required />
+
+        <p id="order-form-error" class="form-error"></p>
+
+        <div class="modal-actions">
+          <button id="cancel-order-btn" class="modal-btn-secondary" type="button">Cancel</button>
+          <button class="modal-btn-primary" type="submit">Confirm Order</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <div id="confirm-modal" class="modal-backdrop hidden" aria-hidden="true">
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="confirm-modal-title">
+      <h3 id="confirm-modal-title">Order Status</h3>
+      <p id="confirm-message" class="confirm-message"></p>
+      <div class="modal-actions">
+        <button id="close-confirm-btn" class="modal-btn-primary" type="button">OK</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="products.js"></script>
+</body>
+</html>
+
+

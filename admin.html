@@ -1,0 +1,80 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Swaad Mahal | Admin Panel</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Manrope:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <nav class="navbar">
+    <div class="brand">
+      <div class="logo-mark" aria-hidden="true">SM</div>
+      <div class="brand-text">
+        <span class="brand-name">Swaad Mahal</span>
+        <span class="brand-tagline">Fine Dining</span>
+      </div>
+    </div>
+
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="products.html">Menu</a></li>
+      <li><a href="admin.html">Admin</a></li>
+      <li><a href="#">Reservations</a></li>
+    </ul>
+
+    <a class="nav-cta" href="#">Book Table</a>
+  </nav>
+
+  <main class="admin-page">
+    <section class="admin-head">
+      <p class="category-kicker">Admin Panel</p>
+      <h1>Order Management</h1>
+      <p>Track notifications and view today, yesterday, weekly, and monthly orders.</p>
+    </section>
+
+    <section class="admin-shell">
+      <aside class="admin-sidebar">
+        <button class="admin-nav-btn active" data-view="notifications" type="button">Notifications</button>
+        <button class="admin-nav-btn" data-view="today" type="button">Today's Orders</button>
+        <button class="admin-nav-btn" data-view="yesterday" type="button">Yesterday's Orders</button>
+        <button class="admin-nav-btn" data-view="weekly" type="button">Weekly Orders</button>
+        <button class="admin-nav-btn" data-view="monthly" type="button">Monthly Orders</button>
+        <button class="admin-nav-btn" data-view="reports" type="button">Reports</button>
+        <button class="admin-nav-btn danger" data-view="clear" type="button">Clear All Data</button>
+      </aside>
+
+      <section class="admin-content">
+        <h2 id="admin-view-title">Notifications</h2>
+        <div id="admin-view-content" class="admin-view-content"></div>
+      </section>
+    </section>
+  </main>
+
+  <div id="modify-order-modal" class="modal-backdrop hidden" aria-hidden="true">
+    <div class="modal-card modify-modal-card" role="dialog" aria-modal="true" aria-labelledby="modify-order-title">
+      <h3 id="modify-order-title">Modify Order</h3>
+      <p id="modify-order-id" class="modify-order-id"></p>
+
+      <div class="modify-add-row">
+        <select id="modify-item-select"></select>
+        <input id="modify-item-qty" type="number" min="1" value="1" />
+        <button id="modify-add-btn" class="modal-btn-primary" type="button">Add Item</button>
+      </div>
+
+      <div id="modify-items-list" class="modify-items-list"></div>
+      <p id="modify-order-total" class="modify-order-total"></p>
+
+      <div class="modal-actions">
+        <button id="close-modify-modal-btn" class="modal-btn-secondary" type="button">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="admin.js"></script>
+</body>
+</html>
+
